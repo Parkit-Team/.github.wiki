@@ -1,6 +1,6 @@
 ## 03.03 (화) ~ 03.04 (수)
 - **Kafka Consumer 구현:** 
-  - `@KafkaListener`를 이용해 `sensor-raw` 데이터를 DTO로 파싱 및 처리.
+  - `@KafkaListener`를 이용해 `sensor-topic` 데이터를 DTO로 파싱 및 처리.
 - **위험 감지 알고리즘:** 
   - 물리 위도/경도가 아닌 센서 거리값(Distance) 기반의 코칭 엔진 개발.
   - 전후방 200cm, 좌우 80cm 임계값 로직 적용.
