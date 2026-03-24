@@ -17,7 +17,7 @@
   - [3주차: 최적화 및 저장](https://github.com/Parkit-Team/.github/wiki/Unit-2:-3%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%80%EC%9E%A5))
 
 
-### 🎨 [Unit 3: UI & Monitoring](Unit3_UI_Monitoring)
+### 🎨 [Unit 3: UI & Monitoring](https://github.com/Parkit-Team/.github/wiki/Unit-3:-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%91%EC%A0%90-&-%EA%B4%80%EC%A0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
   - [1주차: 프로토타입](Unit3/Week1)
   - [2주차: 컴포넌트 개발](Unit3/Week2)
   - [3주차: 관제 고도화](Unit3/Week3)
