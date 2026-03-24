@@ -6,7 +6,7 @@
 
 ---
 ### 🛰️ [Unit 1: Platform](https://github.com/Parkit-Team/.github/wiki/Unit-1:-%ED%94%8C%EB%9E%AB%ED%8F%BC-&-%EB%A9%94%EC%8B%9C%EC%A7%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
-  - [1주차: 하드웨어/인프라](Unit1/Week1)
+  - [1주차: 하드웨어/인프라](https://github.com/Parkit-Team/.github/wiki/Unit-1:-1%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85))
   - [2주차: 데이터 브릿지](Unit1/Week2)
   - [3주차: 배포 자동화](Unit1/Week3)
 
