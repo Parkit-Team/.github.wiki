@@ -16,15 +16,5 @@
 4. **클라우드 네이티브:** Kubernetes(k3s)와 Kafka를 활용하여 고가용성 및 확장성을 갖춘 인프라 구축
 
 ## 프로젝트 일정
-- **전체 기간:** 26.02.23 ~ 26.03.13 (약 10일)
+- **전체 기간:** 26.02.23 ~ 26.03.13 (약 3주)
 - **개발 단계:** 환경 세팅 -> 핵심 로직 개발 -> 파이프라인 통합 -> 인프라 최적화 -> GitOps 배포
-
----
-
-### Wiki 목차
-- [시스템 아키텍처](System_Architecture.md)
-- [데이터 명세 및 통신 규격](Data_Specification.md)
-- [Unit 1: 플랫폼 & 메시징 가이드](Unit1-Platform.md)
-- [Unit 2: 실시간 분석 & 데이터 가이드](Unit2_Analysis.md)
-- [Unit 3: 사용자 접점 & 관제 가이드](Unit3_UI_Monitoring.md)
-- [DevOps 및 트러블슈팅](DevOps_Tips.md)
