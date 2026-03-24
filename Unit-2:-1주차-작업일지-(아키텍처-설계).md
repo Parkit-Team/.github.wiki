@@ -12,6 +12,3 @@
   - `/topic/coaching` 채널을 통한 실시간 가이드 전송 구조 확립.
 - **STOMP DTO 정의:** 
   - `CoachingData` 클래스 설계 (step, steer, distance 등).
-
----
-- 상위 문서: [Unit 2: 실시간 분석 & 데이터 가이드](../Unit2_Analysis.md)
