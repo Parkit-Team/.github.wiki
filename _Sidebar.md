@@ -1,7 +1,7 @@
 ### 🏠 [Home](Home)
 
 
-### 🏗️ [System Architecture](System_Architecture)
+### 🏗️ [System Architecture](https://github.com/Parkit-Team/.github/wiki/%23-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%B0%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 ### 📊 [Data Specification](Data_Specification)
 
 ---
