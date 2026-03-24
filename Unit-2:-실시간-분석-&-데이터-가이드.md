@@ -29,14 +29,3 @@ val coachingId = when {
 ## 4. 기술적 차별점
 - **Kotest 도입:** Kafka 인프라 없이도 순수 비즈니스 로직을 검증할 수 있도록 `BehaviorSpec` 기반의 단위 테스트 환경 구축.
 - **비동기 처리:** 분석 결과를 PostgreSQL에 저장할 때 메인 파이프라인 지연을 방지하기 위해 비동기 저장 로직 적용.
-
----
-
-## 상세 작업일지 (Unit 2: Analysis & Data)
-각 주차별 상세 개발 내역은 아래 문서에서 확인하실 수 있습니다.
-- [**1주차: 백엔드 아키텍처 설계 (Spring Boot, WebSocket)**](Unit2/Week1.md)
-- [**2주차: 주차 분석 로직 개발 (Consumer, Algorithm, Kotest)**](Unit2/Week2.md)
-- [**3주차: 고도화 및 데이터 저장 (Async DB, Optimization)**](Unit2/Week3.md)
-
----
-- 상위 문서: [Home](Home.md)
