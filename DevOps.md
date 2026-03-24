@@ -1,3 +1,9 @@
+## 0. 접속
+`sshp` 로 접속 가능
+- `ssh basic@192.168.201.98 -p 10003`
+- password: `homeless`
+
+
 ## 1. 인프라 설정
 - **Kubernetes (k3s):** 경량화된 k3s 클러스터 위에 모든 서비스를 파드(Pod) 형태로 배포.
 - **GitOps (ArgoCD):** GitHub 저장소의 원격 매니페스트와 실시간 동기화하여 배포 자동화.
