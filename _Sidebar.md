@@ -5,7 +5,7 @@
 ### 📊 [Data Specification](Data_Specification)
 
 ---
-### 🛰️ [Unit 1: Platform](Unit1_Platform)
+### 🛰️ [Unit 1: Platform](https://github.com/Parkit-Team/.github/wiki/Unit-1:-%ED%94%8C%EB%9E%AB%ED%8F%BC-&-%EB%A9%94%EC%8B%9C%EC%A7%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
   - [1주차: 하드웨어/인프라](Unit1/Week1)
   - [2주차: 데이터 브릿지](Unit1/Week2)
   - [3주차: 배포 자동화](Unit1/Week3)
