@@ -24,7 +24,7 @@
 ### Wiki 목차
 - [시스템 아키텍처](System_Architecture.md)
 - [데이터 명세 및 통신 규격](Data_Specification.md)
-- [Unit 1: 플랫폼 & 메시징 가이드](Unit1_Platform.md)
+- [Unit 1: 플랫폼 & 메시징 가이드](Unit1-Platform.md)
 - [Unit 2: 실시간 분석 & 데이터 가이드](Unit2_Analysis.md)
 - [Unit 3: 사용자 접점 & 관제 가이드](Unit3_UI_Monitoring.md)
 - [DevOps 및 트러블슈팅](DevOps_Tips.md)
