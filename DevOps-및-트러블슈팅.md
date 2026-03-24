@@ -16,10 +16,10 @@ alias mon='ssh -L 9090:localhost:9090 basic@192.168.201.98 -p 10003'
 
 ## 3. 주요 트러블슈팅
 ### Kafka Cluster ID Mismatch
-- **현상:** 카프카 파드가 무한 재시작되며 로그에 ID 불일치 에러 발생.
+- **문제상황:** 카프카 파드가 무한 재시작되며 로그에 ID 불일치 에러 발생.
 - **원인:** 볼륨에 저장된 구버전 ID와 YAML 설정값의 충돌.
 - **해결:** 볼륨을 비우거나 로그에 찍힌 ID를 YAML의 `KAFKA_KRAFT_CLUSTER_ID`로 업데이트.
 
 ### Python Kafka Metadata Timeout
-- **현상:** Producer 연결은 되나 데이터 전송 시 타임아웃 발생.
+- **문제상황:** Producer 연결은 되나 데이터 전송 시 타임아웃 발생.
 - **해결:** `KafkaProducer` 생성 시 `api_version=(3, 6, 1)`을 명시하여 버전 핸드쉐이크 과정을 강제 지정.
