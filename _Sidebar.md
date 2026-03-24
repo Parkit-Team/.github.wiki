@@ -20,7 +20,7 @@
 ### 🎨 [Unit 3: UI & Monitoring](https://github.com/Parkit-Team/.github/wiki/Unit-3:-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%91%EC%A0%90-&-%EA%B4%80%EC%A0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
   - [1주차: 프로토타입](https://github.com/Parkit-Team/.github/wiki/Unit-3:-1%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85))
   - [2주차: 컴포넌트 개발](https://github.com/Parkit-Team/.github/wiki/Unit-3:-2%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B0%9C%EB%B0%9C))
-  - [3주차: 관제 고도화](Unit3/Week3)
+  - [3주차: 관제 고도화](https://github.com/Parkit-Team/.github/wiki/Unit-3:-3%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(%EA%B3%A0%EB%8F%84%ED%99%94-%EB%B0%8F-%EA%B4%80%EC%A0%9C)
 
 ---
 
