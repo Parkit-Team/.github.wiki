@@ -12,6 +12,3 @@
   - `BehaviorSpec`을 활용하여 가상 센서값 입력 시 정확한 `coachingId`가 반환되는지 단위 테스트 수행.
 - **Jenkins CI/CD 연동:** 
   - Dockerfile 작성 및 Jenkins 파이프라인을 통한 자동 빌드/배포 환경 구축.
-
----
-- 상위 문서: [Unit 2: 실시간 분석 & 데이터 가이드](../Unit2_Analysis.md)
