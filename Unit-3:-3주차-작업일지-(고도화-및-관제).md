@@ -12,6 +12,3 @@
   - Grafana에서 시스템 리소스 및 소켓 연결 현황 통합 대시보드 제작.
 - **최종 검수:** 
   - 인그레스 라우팅 확인 및 최종 시연 시나리오 화면 테스트 완료.
-
----
-- 상위 문서: [Unit 3: 사용자 접점 & 관제 가이드](https://github.com/Parkit-Team/.github/wiki/Unit-3:-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%91%EC%A0%90-&-%EA%B4%80%EC%A0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
