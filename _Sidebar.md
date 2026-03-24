@@ -13,7 +13,7 @@
 
 ### 🧠 [Unit 2: Analysis](https://github.com/Parkit-Team/.github/wiki/Unit-2:-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B6%84%EC%84%9D-&-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B0%80%EC%9D%B4%EB%93%9C)
   - [1주차: 아키텍처 설계](https://github.com/Parkit-Team/.github/wiki/Unit-2:-1%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84))
-  - [2주차: 핵심 로직 개발](https://github.com/Parkit-Team/.github/wiki/Unit-2:-2%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(%ED%95%B5%EC%8B%AC-%EB%A1%9C%EC%A7%81-%EA%B0%9C%EB%B0%9C)2)
+  - [2주차: 핵심 로직 개발](https://github.com/Parkit-Team/.github/wiki/Unit-2:-2%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(%ED%95%B5%EC%8B%AC-%EB%A1%9C%EC%A7%81-%EA%B0%9C%EB%B0%9C))
   - [3주차: 최적화 및 저장](https://github.com/Parkit-Team/.github/wiki/Unit-2:-3%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EC%9D%BC%EC%A7%80-(%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%80%EC%9E%A5))
 
 
