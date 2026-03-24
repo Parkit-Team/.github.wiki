@@ -1,9 +1,9 @@
 ## 02.26 (목)
 - **프로젝트 초기화:** 
-  - Kotlin 1.9, Java 17, Spring Boot 3.2.x 기반 프로젝트 생성.
-  - Gradle 멀티 모듈 구조 고민 (최종적으로 단일 모듈로 빠른 프로토타이핑 결정).
+  - Kotlin 2.2.x, Java 17, Spring Boot 4.0.x 기반 프로젝트 생성.
+  - Gradle 9.3.x 멀티 모듈 구조 적용 (analysis, socket, report).
 - **데이터베이스 연동:** 
-  - PostgreSQL 및 Redis 연동 설정.
+  - MongoDB 및 Redis 연동 설정.
   - Redis를 이용한 실시간 세션 관리 설계.
 
 ## 02.27 (금)
