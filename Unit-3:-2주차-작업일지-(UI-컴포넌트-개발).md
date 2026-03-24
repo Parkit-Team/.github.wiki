@@ -12,6 +12,3 @@
   - 데이터 유실 방지를 위한 Reconnect 로직 및 에러 핸들링 추가.
 - **코칭 메시지 매핑:** 
   - 서버에서 받은 `coachingId`에 따른 맞춤 아이콘 및 문구 출력 로직 완성.
-
----
-- 상위 문서: [Unit 3: 사용자 접점 & 관제 가이드](https://github.com/Parkit-Team/.github/wiki/Unit-3:-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%91%EC%A0%90-&-%EA%B4%80%EC%A0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
