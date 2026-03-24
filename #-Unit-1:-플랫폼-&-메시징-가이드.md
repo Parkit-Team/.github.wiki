@@ -1,5 +1,3 @@
-# 🛰️ Unit 1: 플랫폼 & 메시징 가이드
-
 ## 1. 개요
 Unit 1은 시뮬레이션 환경(Webots) 구축과 메시지 브로커(Kafka) 인프라를 담당합니다.
 
@@ -37,7 +35,7 @@ ZooKeeper 없이 실행되는 최신 KRaft 모드 Kafka 설정 가이드입니�
 
 ---
 
-## 📅 상세 작업일지 (Unit 1: Platform & Messaging)
+## 상세 작업일지 (Unit 1: Platform & Messaging)
 각 주차별 상세 개발 내역은 아래 문서에서 확인하실 수 있습니다.
 - [**1주차: 인프라 기초 수립 (k3s, Kafka)**](Unit1/Week1.md)
 - [**2주차: 시뮬레이션 및 데이터 브릿지 (Webots, Python)**](Unit1/Week2.md)
