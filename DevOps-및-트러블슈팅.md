@@ -23,6 +23,3 @@ alias mon='ssh -L 9090:localhost:9090 basic@192.168.201.98 -p 10003'
 ### Python Kafka Metadata Timeout
 - **현상:** Producer 연결은 되나 데이터 전송 시 타임아웃 발생.
 - **해결:** `KafkaProducer` 생성 시 `api_version=(3, 6, 1)`을 명시하여 버전 핸드쉐이크 과정을 강제 지정.
-
----
-- 상위 문서: [Home](Home.md)
