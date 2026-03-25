@@ -10,6 +10,3 @@
 - **토픽 생성:** 
   - `sensor-raw` 토픽 생성 (Partition: 3, Replication Factor: 1).
   - `kafka-console-producer`를 이용하여 문자열 데이터 송수신 테스트 성공.
-
----
-- 상위 문서: [Unit 1: 플랫폼 & 메시징 가이드](https://github.com/Parkit-Team/.github/wiki/Unit-1:-%ED%94%8C%EB%9E%AB%ED%8F%BC-&-%EB%A9%94%EC%8B%9C%EC%A7%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
