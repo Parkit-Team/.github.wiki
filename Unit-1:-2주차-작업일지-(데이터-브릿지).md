@@ -12,5 +12,5 @@
 - **성능 튜닝:** 
   - Kafka Pod의 Heap Size(`-Xmx1G`) 조정으로 Out of Memory 방지.
 - **데이터 흐름 검증:** 
-  - Webots 구동 시 `sensor-raw` 토픽에 데이터가 100ms 간격으로 정상 적재되는지 확인.
+  - Webots 구동 시 `sensor-topic` 토픽에 데이터가 100ms 간격으로 정상 적재되는지 확인.
   - Python Producer에서 `api_version=(3, 6, 1)` 명시를 통한 메타데이터 타임아웃 해결.
