@@ -6,12 +6,6 @@
 
 
 ## 03.11 (수)
-* 기능 구현 준비 및 로직 설계:
-    * Kafka 기반 데이터 흐름 및 코칭 로직 구조 설계
-    * 서비스 간 데이터 전달 구조 정의
-* 초기 구현 및 준비 작업:
-    * 주요 기능 개발을 위한 서비스 구조 및 Kafka 연동 준비 (대규모 PR 이전 단계)
-    * mock 기반 테스트 환경 구성 진행
 * 실시간 파이프라인 구축 (Kafka → WebSocket):
     * analysis-service에서 Kafka sensor-topic을 consume하여 코칭 데이터 계산 후 coaching-event 발행 (#10)
     * socket-service에서 Kafka 메시지를 WebSocket(/topic/coaching)으로 브로드캐스트 (#10)
